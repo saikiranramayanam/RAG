@@ -1,0 +1,6 @@
+setup: |
+  pip install -r requirements.txt
+
+test: |
+  python -m tests.test_vector_store
+  python -m tests.test_retriever

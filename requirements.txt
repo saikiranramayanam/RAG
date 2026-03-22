@@ -1,0 +1,27 @@
+# Core
+fastapi
+uvicorn
+pydantic
+
+# PDF + Image Processing
+pymupdf
+pytesseract
+Pillow
+opencv-python
+
+# Embeddings
+sentence-transformers
+torch
+torchvision
+
+# Vector Database
+chromadb
+
+# Vision-Language Model (LLaVA)
+transformers
+accelerate
+
+# Utilities
+numpy
+python-dotenv
+tqdm
